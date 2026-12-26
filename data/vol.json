@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-26",
  "source": "Yahoo Finance via yfinance",
  "method": "sample standard deviation of daily log returns over the last 252 and 756 observations, annualized with the observations per year measured from the dates",
  "assets": [
@@ -9,11 +9,11 @@
    "group": "equity",
    "ko": "코스피",
    "en": "KOSPI",
-   "vol_1y": 0.5722,
-   "vol_3y": 0.3682,
-   "last": "2026-12-17",
-   "n": 1220,
-   "per_year": 244.2
+   "vol_1y": 0.5727,
+   "vol_3y": 0.3684,
+   "last": "2026-12-24",
+   "n": 1221,
+   "per_year": 244.0
   },
   {
    "id": "kosdaq",
@@ -21,11 +21,11 @@
    "group": "equity",
    "ko": "코스닥",
    "en": "KOSDAQ",
-   "vol_1y": 0.5191,
-   "vol_3y": 0.3521,
-   "last": "2026-12-17",
-   "n": 1220,
-   "per_year": 244.2
+   "vol_1y": 0.5194,
+   "vol_3y": 0.3515,
+   "last": "2026-12-24",
+   "n": 1221,
+   "per_year": 244.0
   },
   {
    "id": "spx",
@@ -34,10 +34,10 @@
    "ko": "S&P 500",
    "en": "S&P 500",
    "vol_1y": 0.158,
-   "vol_3y": 0.1584,
-   "last": "2026-12-18",
+   "vol_3y": 0.1586,
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "ndx",
@@ -46,10 +46,10 @@
    "ko": "나스닥 100",
    "en": "Nasdaq 100",
    "vol_1y": 0.2421,
-   "vol_3y": 0.2205,
-   "last": "2026-12-18",
+   "vol_3y": 0.2208,
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "rut",
@@ -57,11 +57,11 @@
    "group": "equity",
    "ko": "러셀 2000",
    "en": "Russell 2000",
-   "vol_1y": 0.1915,
-   "vol_3y": 0.2107,
-   "last": "2026-12-18",
+   "vol_1y": 0.191,
+   "vol_3y": 0.21,
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "sox",
@@ -69,11 +69,11 @@
    "group": "equity",
    "ko": "필라델피아 반도체",
    "en": "PHLX Semiconductor",
-   "vol_1y": 0.5425,
-   "vol_3y": 0.4396,
-   "last": "2026-12-18",
+   "vol_1y": 0.5439,
+   "vol_3y": 0.4405,
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "n225",
@@ -83,7 +83,7 @@
    "en": "Nikkei 225",
    "vol_1y": 0.3004,
    "vol_3y": 0.2643,
-   "last": "2026-12-17",
+   "last": "2026-12-24",
    "n": 1220,
    "per_year": 244.2
   },
@@ -93,11 +93,11 @@
    "group": "equity",
    "ko": "유로스톡스 50",
    "en": "Euro Stoxx 50",
-   "vol_1y": 0.1654,
-   "vol_3y": 0.156,
-   "last": "2026-12-17",
-   "n": 1256,
-   "per_year": 251.4
+   "vol_1y": 0.1656,
+   "vol_3y": 0.1562,
+   "last": "2026-12-24",
+   "n": 1258,
+   "per_year": 251.3
   },
   {
    "id": "ssec",
@@ -105,9 +105,9 @@
    "group": "equity",
    "ko": "상하이종합",
    "en": "Shanghai Composite",
-   "vol_1y": 0.148,
-   "vol_3y": 0.1599,
-   "last": "2026-12-17",
+   "vol_1y": 0.1479,
+   "vol_3y": 0.16,
+   "last": "2026-12-24",
    "n": 1211,
    "per_year": 242.4
   },
@@ -117,11 +117,11 @@
    "group": "equity",
    "ko": "신흥국 주식(EEM)",
    "en": "Emerging equities (EEM)",
-   "vol_1y": 0.2919,
+   "vol_1y": 0.2921,
    "vol_3y": 0.2163,
-   "last": "2026-12-18",
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "tlt",
@@ -129,11 +129,11 @@
    "group": "bond",
    "ko": "미국 장기국채(TLT)",
    "en": "US long Treasuries (TLT)",
-   "vol_1y": 0.1005,
-   "vol_3y": 0.123,
-   "last": "2026-12-18",
+   "vol_1y": 0.1004,
+   "vol_3y": 0.122,
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "agg",
@@ -141,11 +141,11 @@
    "group": "bond",
    "ko": "미국 종합채권(AGG)",
    "en": "US aggregate bonds (AGG)",
-   "vol_1y": 0.0428,
-   "vol_3y": 0.0482,
-   "last": "2026-12-18",
+   "vol_1y": 0.0427,
+   "vol_3y": 0.048,
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "hyg",
@@ -155,9 +155,9 @@
    "en": "US high yield (HYG)",
    "vol_1y": 0.0395,
    "vol_3y": 0.0467,
-   "last": "2026-12-18",
+   "last": "2026-12-24",
    "n": 1255,
-   "per_year": 251.1
+   "per_year": 251.2
   },
   {
    "id": "gold",
@@ -165,11 +165,11 @@
    "group": "commodity",
    "ko": "금",
    "en": "Gold",
-   "vol_1y": 0.296,
-   "vol_3y": 0.2255,
-   "last": "2026-12-18",
+   "vol_1y": 0.2957,
+   "vol_3y": 0.2257,
+   "last": "2026-12-24",
    "n": 1258,
-   "per_year": 251.7
+   "per_year": 251.8
   },
   {
    "id": "wti",
@@ -177,11 +177,11 @@
    "group": "commodity",
    "ko": "원유(WTI)",
    "en": "Crude oil (WTI)",
-   "vol_1y": 0.5829,
-   "vol_3y": 0.4172,
-   "last": "2026-12-18",
+   "vol_1y": 0.5845,
+   "vol_3y": 0.4181,
+   "last": "2026-12-24",
    "n": 1257,
-   "per_year": 251.5
+   "per_year": 251.6
   },
   {
    "id": "copper",
@@ -189,11 +189,11 @@
    "group": "commodity",
    "ko": "구리",
    "en": "Copper",
-   "vol_1y": 0.286,
+   "vol_1y": 0.2858,
    "vol_3y": 0.3059,
-   "last": "2026-12-18",
+   "last": "2026-12-24",
    "n": 1258,
-   "per_year": 251.7
+   "per_year": 251.8
   },
   {
    "id": "usdkrw",
@@ -201,11 +201,11 @@
    "group": "fx",
    "ko": "달러/원",
    "en": "USD/KRW",
-   "vol_1y": 0.1072,
+   "vol_1y": 0.1074,
    "vol_3y": 0.0988,
-   "last": "2026-12-19",
-   "n": 1301,
-   "per_year": 260.2
+   "last": "2026-12-24",
+   "n": 1299,
+   "per_year": 260.1
   },
   {
    "id": "btc",
@@ -213,9 +213,9 @@
    "group": "crypto",
    "ko": "비트코인",
    "en": "Bitcoin",
-   "vol_1y": 0.4689,
-   "vol_3y": 0.4612,
-   "last": "2026-12-19",
+   "vol_1y": 0.4754,
+   "vol_3y": 0.4631,
+   "last": "2026-12-26",
    "n": 1826,
    "per_year": 365.0
   }
